@@ -1,0 +1,76 @@
+================================================================================
+EXECUTIVE SUMMARY: UNLOCKING REVENUE & REGIONAL SALES PIPELINE BOTTLENECKS
+Dataset: RegionalSales2025.csv (50,000 Transactions | FY 2025)
+================================================================================
+
+1. HEADLINE PERFORMANCE KPIs
+--------------------------------------------------------------------------------
+- Total Orders Processed      : 50,000
+- Total Completed Sales       : $14,649,274.75 (39,788 orders; 79.58%)
+- Total Cancellations         : 4,800 orders (9.60% of all orders)
+- Total Returns               : 5,412 orders (10.82% of all orders)
+- Total Revenue Lost          : $3,949,111.45 out of $18,598,386.20 gross (21.23%)
+- Completed Average Order Val : $368.18
+- Most Returned Product       : Air Fryer XL (Home Appliances) - 708 returns ($295,183.50)
+- Peak vs. Trough Month       : Peak in 2025-11 ($1,625,403.70) vs. Trough in 2025-02 ($957,891.50)
+
+2. KEY DIAGNOSTIC INSIGHTS
+--------------------------------------------------------------------------------
+A) Which region is underperforming and why?
+   - SOUTH is the clear bottleneck region: 46.3% of South orders fail
+     (21.86% Cancelled, 24.45% Returned), compared to just 9.76% in West
+     and 12.07% in East. North sits second-highest at 22.55%.
+   - All 3 of the highest revenue-loss Region/Product combinations occur in SOUTH:
+     1. South - Smart LED TV 43" (Electronics): $221,193.00 lost across 393 orders (171 cancelled, 222 returned).
+     2. South - Ergonomic Mesh Chair (Furniture): $163,631.80 lost across 224 orders (111 cancelled, 113 returned).
+     3. South - Air Fryer XL (Home Appliances): $159,516.75 lost across 391 orders (137 cancelled, 254 returned).
+
+B) Are certain agents associated with more cancellations?
+   - YES. Cancellation rates vary nearly 8.4x across the 12-agent roster:
+     - Rahul Menon (South): 29.10% cancellation rate (921 / 3,165 orders; $517,736.25 completed)
+     - Arjun Reddy (South): 18.37% cancellation rate (591 / 3,218 orders; $667,220.35 completed)
+     - Divya Iyer (South): 18.12% cancellation rate (566 / 3,124 orders; $660,566.55 completed)
+     - Siddharth Rao (North): 16.49% cancellation rate (578 / 3,505 orders; $956,986.40 completed)
+   - Top-performing agents by completed revenue (SQL Query 5):
+     1. Vikram Joshi (West): $1,959,576.00 (90.94% completion rate)
+     2. Sneha Patel (West): $1,940,076.20 (91.09% completion rate)
+     3. Aarav Mehta (East): $1,801,088.95 (89.72% completion rate)
+     4. Priya Nair (East): $1,511,492.85 (86.77% completion rate)
+     5. Ananya Verma (North): $1,351,301.35 (78.89% completion rate)
+
+C) Which category needs promotion or improvement?
+   - Electronics     : $4,721,214.10 (32.23% share) | Completed AOV: $502.47
+   - Home Appliances : $3,288,418.95 (22.45% share) | Completed AOV: $390.64
+   - Furniture       : $2,585,602.70 (17.65% share) | Completed AOV: $490.72
+   - Apparel         : $2,211,706.90 (15.1% share) | Completed AOV: $252.94
+   - Office Supplies : $1,842,332.10 (12.58% share) | Completed AOV: $231.42
+   - PROMOTION OPPORTUNITY: Office Supplies (12.58% share, $231.42 AOV) and Apparel (15.1% share, $252.94 AOV)
+     have low AOV and smaller revenue share despite strong order completion. Cross-sell bundles and volume tiers
+     can raise basket sizes.
+   - QUALITY / FULFILLMENT IMPROVEMENT: Electronics (32.23% share, $502.47 AOV) and Home Appliances (22.45% share,
+     $390.64 AOV) drive 54.68% of revenue, yet suffer severe return losses on Smart LED TV 43" and Air Fryer XL.
+
+D) Is customer dissatisfaction concentrated in a region?
+   - YES. Out of 705 customers with >= 3 returns, dissatisfaction is heavily concentrated in SOUTH:
+     - South : 301 repeat-return customers (42.7%)
+     - North : 195 repeat-return customers (27.7%)
+     - East  : 116 repeat-return customers (16.5%)
+     - West  : 93 repeat-return customers (13.2%)
+   - Top chronic returner: CUST-2272 (South) with 28 returns totaling $12,018.30.
+
+3. SUGGESTED ACTION PLAN
+--------------------------------------------------------------------------------
+1. Audit South Region Logistics & Pre-Shipment QA (Immediate Priority):
+   - Investigate fulfillment carrier SLAs, transit damage, and stockout cancellations in the South hub,
+     prioritizing Smart LED TV 43" and Air Fryer XL packaging and pre-dispatch inspection.
+2. Targeted Sales Agent Coaching & Order Verification:
+   - Put Rahul Menon (29.10% cancel rate) and Siddharth Rao (16.49% cancel rate) on structured order-qualification
+     coaching and automated inventory-lock confirmation before order submission. Pair with top mentors
+     (Vikram Joshi, Sneha Patel, Aarav Mehta).
+3. Repeat-Return Customer Intervention Program:
+   - Flag the 301 high-frequency South return accounts (>= 3 returns) for proactive customer-success outreach,
+     root-cause surveys, and revised return-eligibility guardrails where abuse is detected.
+4. Category Mix & Q4 Peak Readiness:
+   - Launch B2B/workspace bundles for Office Supplies (e.g., Toner + Desk Accessories) and multi-buy promos for
+     Apparel to lift AOV, while pre-positioning South & North inventory ahead of the Oct-Dec Q4 demand spike.
+================================================================================
